@@ -4,6 +4,8 @@
 
 MCA Final-Year Research Project
 
+![PharmaLens preview](./preview.png)
+
 ## Current implementation phases
 
 The expanded research benchmark is complete: 57 trained runs across corrected KIBA, broad non-kinase Ki/Kd and 11 supported family cohorts, followed by validation-locked held-out evaluation. The non-kinase data contains 309,685 Ki and 21,219 Kd observations across 1,638 distinct proteins. Family views overlap their broad datasets; they are not independent external sources.
